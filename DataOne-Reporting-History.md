@@ -57,7 +57,7 @@ A second number that provides some insight into node behavior is the number of y
 
 Nodes that have only one version of their records (revision ratio = 1) are the largest observed group with sixteen members. The largest group of these nodes (7/16) have submitted all of there records during one year. The largest collection of original records (31,000+) were submitted over 4 years by CDL.
 
-![ORNLDAACVsUS_MPC](ORNLDAACVsUS_MPC.png) 
+![ORNDACVsUS_MPC](https://github.com/NCEAS/metadig/blob/master/Publications/DataOneReportingHistory/reports/NodeCounts/ORNLDAACVsUS_MPC.png)!
 
 This Figure shows yearly submission counts for ORNLDAAC (blue) and US\_MPC (red). ORNLDAAC submitted 1237 records over four years (2012-2015) while US\_MPC submitted 258 records during one year (2014). Note that the AllVersions and MostRecent data overlap for both of these nodes indicating no revisions (revision ratio = 1).
 
