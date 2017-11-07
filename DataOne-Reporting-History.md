@@ -62,6 +62,7 @@ Nodes that have only one version of their records (revision ratio = 1) are the l
 This Figure shows yearly submission counts for ORNLDAAC (blue) and US\_MPC (red). ORNLDAAC submitted 1237 records over four years (2012-2015) while US\_MPC submitted 258 records during one year (2014). Note that the AllVersions and MostRecent data overlap for both of these nodes indicating no revisions (revision ratio = 1).
 
 Member nodes with large revision ratios show histories with large numbers of submitted records that are eventually obsoleted by new versions. Two of the most active are shown in the Figure below. SANPARKS has the largest observed revision ratio (4.7) and a long and active history of submitting many records (blue dashed line, 1639 total) that are eventually revised down to a much smaller number (348) of final records (blue solid line). GOA submitted most of their records during 2012 and 2013 (red dashed line) and revised many of these (red solid line). A similar pattern is observed during 2016.
+
 ![SANPARKSVsGOA] (https://github.com/NCEAS/metadig/blob/master/Publications/DataOneReportingHistory/reports/NodeCounts/SANPARKSVsGOA.png)
 
 
